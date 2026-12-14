@@ -13,6 +13,8 @@ db.sqlite3
 
 # Uploaded Files
 media/
+products/*.jpeg
 
 # Static Files
 staticfiles/
+
