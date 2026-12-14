@@ -1,0 +1,18 @@
+# Virtual Environment
+djenv/
+
+# Environment Variables
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Database
+db.sqlite3
+
+# Uploaded Files
+media/
+
+# Static Files
+staticfiles/
