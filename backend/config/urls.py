@@ -17,6 +17,8 @@ urlpatterns = [
     # Wishlist URLs
     path('api/wishlist/', include('wishlist.urls')),
 
+    path('api/orders/', include('orders.urls')),
+
 
     # JWT Authentication URLs
     path('api/token/', TokenObtainPairView.as_view(), name='token_obtain_pair'),
