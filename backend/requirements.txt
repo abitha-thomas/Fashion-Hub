@@ -7,3 +7,4 @@ Pillow
 python-decouple
 razorpay
 reportlab
+django-filter
